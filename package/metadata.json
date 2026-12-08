@@ -1,0 +1,22 @@
+{
+    "KPlugin": {
+        "Id": "com.xamir.maclikedock",
+        "Name": "Mac-like Dock",
+        "Name[es]": "Dock estilo Mac",
+        "Description": "A macOS-style dock with magnification, drag to reorder and drag out to remove",
+        "Description[es]": "Un dock estilo macOS con zoom, arrastrar para reordenar y arrastrar fuera para quitar",
+        "Icon": "preferences-system-windows",
+        "Category": "Windows and Tasks",
+        "Authors": [
+            {
+                "Name": "Xamir"
+            }
+        ],
+        "License": "MIT",
+        "Version": "1.0.0",
+        "Website": "https://github.com/XAMIR1855/maclike-dock",
+        "BugReportUrl": "https://github.com/XAMIR1855/maclike-dock/issues"
+    },
+    "KPackageStructure": "Plasma/Applet",
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
